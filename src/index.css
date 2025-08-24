@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* Financial Dashboard Theme */
+    --background: 216 28% 7%;
+    --foreground: 213 31% 91%;
+
+    --card: 216 28% 9%;
+    --card-foreground: 213 31% 91%;
+
+    --popover: 216 28% 9%;
+    --popover-foreground: 213 31% 91%;
+
+    --primary: 142 70% 45%;
+    --primary-foreground: 216 28% 7%;
+
+    --secondary: 216 19% 17%;
+    --secondary-foreground: 213 31% 91%;
+
+    --muted: 216 19% 17%;
+    --muted-foreground: 213 13% 65%;
+
+    --accent: 142 70% 45%;
+    --accent-foreground: 216 28% 7%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+
+    --success: 142 70% 45%;
+    --success-foreground: 216 28% 7%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 216 28% 7%;
+
+    --border: 216 19% 17%;
+    --input: 216 19% 17%;
+    --ring: 142 70% 45%;
+
+    --radius: 0.75rem;
+
+    /* Financial specific colors */
+    --bull: 142 70% 45%;
+    --bear: 0 84% 60%;
+    --neutral: 213 13% 65%;
+    
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(142 70% 45%), hsl(142 70% 35%));
+    --gradient-card: linear-gradient(135deg, hsl(216 28% 9%), hsl(216 19% 11%));
+    --gradient-header: linear-gradient(90deg, hsl(216 28% 7%), hsl(216 19% 9%));
+    
+    /* Shadows */
+    --shadow-card: 0 4px 20px hsl(216 28% 4% / 0.3);
+    --shadow-success: 0 0 20px hsl(142 70% 45% / 0.2);
+    --shadow-danger: 0 0 20px hsl(0 84% 60% / 0.2);
+
+    --sidebar-background: 216 28% 9%;
+    --sidebar-foreground: 213 31% 91%;
+    --sidebar-primary: 142 70% 45%;
+    --sidebar-primary-foreground: 216 28% 7%;
+    --sidebar-accent: 216 19% 17%;
+    --sidebar-accent-foreground: 213 31% 91%;
+    --sidebar-border: 216 19% 17%;
+    --sidebar-ring: 142 70% 45%;
+  }
+
+  .dark {
+    /* Same as root since we're using dark theme by default */
+    --background: 216 28% 7%;
+    --foreground: 213 31% 91%;
+    --card: 216 28% 9%;
+    --card-foreground: 213 31% 91%;
+    --popover: 216 28% 9%;
+    --popover-foreground: 213 31% 91%;
+    --primary: 142 70% 45%;
+    --primary-foreground: 216 28% 7%;
+    --secondary: 216 19% 17%;
+    --secondary-foreground: 213 31% 91%;
+    --muted: 216 19% 17%;
+    --muted-foreground: 213 13% 65%;
+    --accent: 142 70% 45%;
+    --accent-foreground: 216 28% 7%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 210 40% 98%;
+    --success: 142 70% 45%;
+    --success-foreground: 216 28% 7%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 216 28% 7%;
+    --border: 216 19% 17%;
+    --input: 216 19% 17%;
+    --ring: 142 70% 45%;
+    --bull: 142 70% 45%;
+    --bear: 0 84% 60%;
+    --neutral: 213 13% 65%;
+    --gradient-primary: linear-gradient(135deg, hsl(142 70% 45%), hsl(142 70% 35%));
+    --gradient-card: linear-gradient(135deg, hsl(216 28% 9%), hsl(216 19% 11%));
+    --gradient-header: linear-gradient(90deg, hsl(216 28% 7%), hsl(216 19% 9%));
+    --shadow-card: 0 4px 20px hsl(216 28% 4% / 0.3);
+    --shadow-success: 0 0 20px hsl(142 70% 45% / 0.2);
+    --shadow-danger: 0 0 20px hsl(0 84% 60% / 0.2);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
